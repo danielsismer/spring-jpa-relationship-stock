@@ -24,6 +24,7 @@ public class Product {
 
     @ManyToOne
     @JsonIgnore
+    @JoinColumn(name = "category_id")
     private Category category;
 
     public Product(String name, double price) {
