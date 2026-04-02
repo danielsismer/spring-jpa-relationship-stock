@@ -43,13 +43,10 @@ This project was developed as part of **Activity 3 — Market-Oriented Domain Re
 
 ```bash
 src
- ├── controller
- ├── service
- ├── repository
- ├── dto
- ├── entity
- ├── exception
- └── config
+ ├── presentation
+ ├── application
+ ├── infrastructure
+ └── domain
 ```
 
 ---
