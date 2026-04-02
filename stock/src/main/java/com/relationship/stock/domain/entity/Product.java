@@ -23,6 +23,7 @@ public class Product {
     private double price;
 
     @ManyToOne
+    @JsonIgnore
     private Category category;
 
     public Product(String name, double price) {
